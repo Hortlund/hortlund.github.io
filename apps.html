@@ -3,27 +3,28 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Apps | highball.se</title>
-    <meta name="description" content="Browse We Go Jim, the workout tracker for iPhone and iPad now available on the App Store.">
-    <meta name="theme-color" content="#0b0d10">
+    <title>Projects | highball.se</title>
+    <meta name="description" content="Explore We Go Jim, a workout tracker for iPhone and iPad, and tunnl, a self-hosted HTTPS tunnel for local apps and APIs.">
+    <meta name="theme-color" content="#101419">
     <link rel="canonical" href="https://highball.se/apps.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="highball.se">
-    <meta property="og:title" content="Apps by Andreas Hortlund">
-    <meta property="og:description" content="Browse We Go Jim, a private workout tracker for iPhone and iPad available on the App Store.">
+    <meta property="og:title" content="Projects by Andreas Hortlund">
+    <meta property="og:description" content="Explore We Go Jim, a workout tracker for iPhone and iPad, and tunnl, a self-hosted HTTPS tunnel for local apps and APIs.">
     <meta property="og:url" content="https://highball.se/apps.html">
     <meta property="og:image" content="https://highball.se/assets/wgj-search-result.jpg">
     <meta property="og:image:alt" content="We Go Jim — Plan. Lift. Progress. Workout tracking for iPhone and iPad.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Apps by Andreas Hortlund">
-    <meta name="twitter:description" content="Browse We Go Jim, a private workout tracker for iPhone and iPad available on the App Store.">
+    <meta name="twitter:title" content="Projects by Andreas Hortlund">
+    <meta name="twitter:description" content="Explore We Go Jim, a workout tracker for iPhone and iPad, and tunnl, a self-hosted HTTPS tunnel for local apps and APIs.">
     <meta name="twitter:image" content="https://highball.se/assets/wgj-search-result.jpg">
     <meta name="apple-itunes-app" content="app-id=6760931499, app-argument=https://apps.apple.com/us/app/we-go-jim/id6760931499">
     <link rel="icon" type="image/svg+xml" href="assets/highball-icon.svg">
     <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/projects.css">
   </head>
   <body>
-    <div class="site-shell wgj-theme">
+    <div class="site-shell">
       <header class="site-header">
         <a class="brand" href="index.html" aria-label="highball.se home">
           <span class="brand-mark">ハイボ</span>
@@ -32,43 +33,53 @@
 
         <nav class="nav" aria-label="Primary navigation">
           <a href="index.html" data-nav>Home</a>
-          <a href="apps.html" data-nav>Apps</a>
+          <a href="apps.html" data-nav>Projects</a>
           <a href="lil-log.html" data-nav>Lil Log</a>
           <a href="about.html" data-nav>About</a>
         </nav>
       </header>
 
-      <main>
-        <section class="page-title" aria-labelledby="apps-title">
-          <span class="eyebrow">Apps</span>
-          <h1 id="apps-title">Software I ship outside work.</h1>
-        </section>
+      <main class="project-main">
+        <header class="portfolio-intro">
+          <h1>Projects</h1>
+          <p>Independent software by Andreas Hortlund.</p>
+        </header>
 
-        <section class="grid one-app-grid" aria-label="Available app">
-          <article class="card app-card product-row">
-            <a class="wgj-listing-art" href="wgj/index.html" aria-label="Explore We Go Jim">
-              <img src="assets/wgj-header.jpg" width="1920" height="823" alt="We Go Jim. We're all going to make it.">
-            </a>
-            <img class="wgj-app-icon" src="assets/wgj-app-icon.png" alt="We Go Jim app icon">
-            <div>
-              <div class="badge">App Store · #9 Health &amp; Fitness Paid Apps</div>
+        <div class="project-list">
+          <article class="project-row project-row-jim">
+            <div class="project-copy">
               <h2>We Go Jim</h2>
-              <p>A free, private workout tracker for iPhone and iPad. Plan strength routines, record outdoor cardio, and follow your progress with PRs, muscle heatmaps, and training milestones.</p>
-              <div class="tag-row" aria-label="We Go Jim tags">
-                <span class="tag">Workouts</span>
-                <span class="tag">Templates</span>
-                <span class="tag">Progress</span>
+              <p class="project-lead">A workout tracker for iPhone and iPad.</p>
+              <p>Log strength training, build routines, and follow your progress with local-first storage.</p>
+              <p class="project-milestone">Reached #9 in Health &amp; Fitness Paid Apps.</p>
+              <div class="project-actions">
+                <a class="project-button project-button-primary" href="wgj/">View App</a>
+                <a class="app-store-badge-link" href="https://apps.apple.com/us/app/we-go-jim/id6760931499">
+                  <img class="app-store-badge" src="assets/download-on-app-store.svg" width="120" height="40" alt="Download We Go Jim on the App Store">
+                </a>
               </div>
             </div>
-            <div class="button-row">
-              <a class="app-store-badge-link" href="https://apps.apple.com/us/app/we-go-jim/id6760931499" target="_blank" rel="noopener" aria-label="Download We Go Jim on the App Store">
-                <img class="app-store-badge" src="assets/download-on-app-store.svg" alt="Download on the App Store">
-              </a>
-              <a class="button" href="wgj/index.html">View App</a>
-            </div>
+            <a class="project-visual workout-preview" href="assets/wgj-active-workout.png" data-image-viewer aria-label="Open We Go Jim workout screenshot">
+              <span class="workout-device">
+                <img src="assets/wgj-workout-preview.webp" width="440" height="957" alt="We Go Jim showing an active strength workout" fetchpriority="high">
+              </span>
+            </a>
           </article>
 
-        </section>
+          <article class="project-row project-row-tunnl">
+            <div class="project-copy">
+              <h2>tunnl</h2>
+              <p class="project-lead">Self-hosted HTTPS tunnels for local apps and APIs.</p>
+              <div class="project-actions">
+                <a class="project-text-link" href="tunnl/">View Project <span aria-hidden="true">→</span></a>
+                <a class="project-text-link" href="https://github.com/Hortlund/tunnl">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <a class="project-visual relay-preview" href="assets/tunnl-admin-overview.webp" data-image-viewer aria-label="Open tunnl relay overview screenshot">
+              <img src="assets/tunnl-admin-overview.webp" width="1440" height="1096" alt="tunnl admin overview with sample traffic and active tunnels" loading="lazy" decoding="async">
+            </a>
+          </article>
+        </div>
       </main>
 
       <footer class="site-footer">
@@ -81,7 +92,7 @@
         </div>
 
         <div class="footer-links" aria-label="Footer links">
-          <a href="apps.html">Apps</a>
+          <a href="apps.html">Projects</a>
           <a href="lil-log.html">Lil Log</a>
           <a href="about.html">About</a>
           <a href="https://www.linkedin.com/in/andreas-hortlund-245482121" target="_blank">LinkedIn</a>

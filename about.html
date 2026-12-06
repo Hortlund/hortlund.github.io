@@ -4,23 +4,25 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>About | highball.se</title>
-    <meta name="description" content="Learn about Andreas Hortlund, a software engineer focused on backend systems, DevOps, infrastructure, system design, and developer tooling.">
+    <meta name="description" content="Learn about Andreas Hortlund, a software engineer in Karlstad, Sweden, and his interests in platform engineering, system architecture, and AI infrastructure.">
     <meta name="author" content="Andreas Hortlund">
     <meta name="theme-color" content="#0b0d10">
     <link rel="canonical" href="https://highball.se/about.html">
     <meta property="og:type" content="profile">
     <meta property="og:site_name" content="highball.se">
     <meta property="og:title" content="About Andreas Hortlund">
-    <meta property="og:description" content="Software engineer focused on backend systems, DevOps, infrastructure, system design, and developer tooling.">
+    <meta property="og:description" content="Software engineer in Karlstad, Sweden, with interests in platform engineering, system architecture, and AI infrastructure.">
     <meta property="og:url" content="https://highball.se/about.html">
     <meta property="og:image" content="https://highball.se/assets/andreas-hortlund-portrait.png">
     <meta property="og:image:alt" content="Portrait of Andreas Hortlund">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="About Andreas Hortlund">
-    <meta name="twitter:description" content="Software engineer focused on backend systems, DevOps, infrastructure, system design, and developer tooling.">
+    <meta name="twitter:description" content="Software engineer in Karlstad, Sweden, with interests in platform engineering, system architecture, and AI infrastructure.">
     <meta name="twitter:image" content="https://highball.se/assets/andreas-hortlund-portrait.png">
     <link rel="icon" type="image/svg+xml" href="assets/highball-icon.svg">
     <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/projects.css">
+    <link rel="stylesheet" href="assets/editorial.css">
   </head>
   <body>
     <div class="site-shell wgj-theme">
@@ -32,87 +34,90 @@
 
         <nav class="nav" aria-label="Primary navigation">
           <a href="index.html" data-nav>Home</a>
-          <a href="apps.html" data-nav>Apps</a>
+          <a href="apps.html" data-nav>Projects</a>
           <a href="lil-log.html" data-nav>Lil Log</a>
           <a href="about.html" data-nav>About</a>
         </nav>
       </header>
 
-      <main>
-        <section class="profile" aria-labelledby="about-title">
-          <img class="profile-photo" src="assets/andreas-hortlund-portrait.png" alt="Andreas Hortlund">
+      <main class="project-main">
+        <header class="portfolio-intro about-intro">
           <div>
-            <span class="eyebrow">About</span>
-            <h1 id="about-title">I’m Andreas Hortlund.<br>I build systems, infrastructure, and tools for developers.</h1>
-            <p>My work sits across backend engineering, DevOps, infrastructure, and system design. I’m especially interested in Go, compilers, programming languages, and the machinery that makes software reliable in production.</p>
+            <h1>Andreas Hortlund</h1>
+            <p class="about-lead">Software engineer in Karlstad, Sweden.</p>
+            <p>I build backend systems and care about what happens after the code ships. I’m drawn to the tools and design decisions that keep software reliable in production.</p>
+            <nav class="project-actions" aria-label="Profile links">
+              <a class="project-text-link" href="https://www.linkedin.com/in/andreas-hortlund-245482121">LinkedIn</a>
+              <a class="project-text-link" href="https://github.com/Hortlund">GitHub</a>
+              <a class="project-text-link" href="https://x.com/hortlund">X</a>
+            </nav>
           </div>
-        </section>
+          <a class="about-portrait-link" href="assets/andreas-hortlund-portrait.png" data-image-viewer aria-label="Open portrait of Andreas Hortlund">
+            <img class="about-portrait" src="assets/andreas-hortlund-portrait.webp" width="800" height="800" alt="Portrait of Andreas Hortlund" fetchpriority="high">
+          </a>
+        </header>
 
-        <section class="section" aria-labelledby="tools-title">
-          <div class="section-head">
-            <div>
-              <span class="eyebrow">Tools</span>
-              <h2 id="tools-title">What I work on</h2>
-            </div>
-          </div>
-          <div class="tool-list" aria-label="Tools and technologies">
-            <div>
-              <span>Backend &amp; systems</span>
-              <p>Go, TypeScript, .NET, SQL, Linux</p>
-            </div>
-            <div>
-              <span>Infrastructure &amp; delivery</span>
-              <p>DevOps, cloud infrastructure, CI/CD, automation, observability</p>
-            </div>
-            <div>
-              <span>Languages &amp; tooling</span>
-              <p>Compilers, programming languages, developer tooling, system design</p>
-            </div>
-            <div>
-              <span>Independent products</span>
-              <p>iOS, Swift, SwiftUI, CloudKit, StoreKit</p>
-            </div>
-          </div>
-        </section>
+        <div class="about-details">
+          <section aria-labelledby="experience-title">
+            <h2 class="project-list-heading" id="experience-title">Experience</h2>
+            <ol>
+              <li>
+                <h3>NEXTA</h3>
+                <p>Software Engineer</p>
+                <p class="about-dates"><time datetime="2026-01">Jan 2026</time> – Present</p>
+              </li>
+              <li>
+                <h3>CGI</h3>
+                <p>Software Engineer</p>
+                <p class="about-dates"><time datetime="2023-06">Jun 2023</time> – <time datetime="2026-01">Jan 2026</time></p>
+              </li>
+              <li>
+                <h3>Askås</h3>
+                <p>Software Developer</p>
+                <p class="about-dates"><time datetime="2021-06">Jun 2021</time> – <time datetime="2023-06">Jun 2023</time></p>
+              </li>
+            </ol>
+          </section>
 
-        <section class="section" aria-labelledby="experience-title">
-          <div class="section-head">
-            <div>
-              <span class="eyebrow">Experience</span>
-              <h2 id="experience-title">Experience</h2>
-            </div>
-          </div>
-          <div class="timeline">
-            <article class="timeline-item">
-              <h3>Software Engineer · NEXTA</h3>
-              <p>Jan 2026 – Present · Karlstad, Varmland County, Sweden · Hybrid</p>
-            </article>
-            <article class="timeline-item">
-              <h3>Software Engineer · CGI</h3>
-              <p>Jun 2023 – Jan 2026 · Karlstad, Varmland County, Sweden · Hybrid</p>
-            </article>
-            <article class="timeline-item">
-              <h3>Software Developer · Askås</h3>
-              <p>Jun 2021 – Jun 2023 · Karlstad, Varmland County, Sweden</p>
-            </article>
-            <article class="timeline-item">
-              <h3>Independent Product · We Go Jim</h3>
-            </article>
-          </div>
-        </section>
+          <section aria-labelledby="tools-title">
+            <h2 class="project-list-heading" id="tools-title">Work and interests</h2>
+            <dl>
+              <div>
+                <dt>Backend &amp; system architecture</dt>
+                <dd>Go, TypeScript, .NET, SQL, Linux</dd>
+              </div>
+              <div>
+                <dt>Platform engineering</dt>
+                <dd>DevOps, cloud infrastructure, CI/CD, automation, observability</dd>
+              </div>
+              <div>
+                <dt>AI infrastructure</dt>
+                <dd>How large language models (LLMs) are deployed and operated</dd>
+              </div>
+              <div>
+                <dt>Languages &amp; tooling</dt>
+                <dd>Compilers, programming languages, and developer tools</dd>
+              </div>
+              <div>
+                <dt>iOS development</dt>
+                <dd>iOS, Swift, SwiftUI, CloudKit, StoreKit</dd>
+              </div>
+            </dl>
+          </section>
+        </div>
 
-        <section class="section" aria-labelledby="resume-links-title">
-          <div class="section-head">
-            <div>
-              <span class="eyebrow">Profiles</span>
-              <h2 id="resume-links-title">Elsewhere</h2>
-            </div>
-          </div>
-          <nav class="profile-links" aria-label="Profile links">
-            <a href="https://www.linkedin.com/in/andreas-hortlund-245482121" target="_blank">LinkedIn</a>
-            <a href="https://github.com/Hortlund" target="_blank">GitHub</a>
-            <a href="https://x.com/hortlund" target="_blank">X</a>
-          </nav>
+        <section class="about-projects" aria-labelledby="about-projects-title">
+          <h2 class="project-list-heading" id="about-projects-title">Independent projects</h2>
+          <ul>
+            <li>
+              <a class="project-text-link" href="wgj/">We Go Jim</a>
+              <p>A workout tracker for iPhone and iPad.</p>
+            </li>
+            <li>
+              <a class="project-text-link" href="tunnl/">tunnl</a>
+              <p>Self-hosted HTTPS tunnels for local apps and APIs.</p>
+            </li>
+          </ul>
         </section>
       </main>
 
@@ -126,7 +131,7 @@
         </div>
 
         <div class="footer-links" aria-label="Footer links">
-          <a href="apps.html">Apps</a>
+          <a href="apps.html">Projects</a>
           <a href="lil-log.html">Lil Log</a>
           <a href="about.html">About</a>
           <a href="https://www.linkedin.com/in/andreas-hortlund-245482121" target="_blank">LinkedIn</a>

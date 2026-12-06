@@ -1,0 +1,240 @@
+.site-shell > .project-main {
+  width: var(--content-width);
+  margin-inline: auto;
+  padding: clamp(32px, 4.5vw, 64px) 0 clamp(44px, 6vw, 82px);
+}
+
+.portfolio-intro {
+  margin-bottom: clamp(40px, 5vw, 72px);
+}
+
+.portfolio-intro h1,
+.project-intro h1 {
+  margin: 0 0 14px;
+  font-size: clamp(2.875rem, 7.7vw, 6.125rem);
+  line-height: 1;
+  letter-spacing: -0.065em;
+  text-wrap: balance;
+}
+
+.portfolio-intro p,
+.project-intro p {
+  max-width: 46rem;
+  margin-bottom: 4px;
+  font-size: clamp(1rem, 1.8vw, 1.25rem);
+}
+
+.portfolio-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.project-list-heading {
+  margin-bottom: 24px;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  letter-spacing: -0.035em;
+}
+
+.project-row {
+  display: grid;
+  align-items: center;
+  gap: clamp(28px, 5vw, 72px);
+}
+
+.project-row-jim {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+}
+
+.project-row + .project-row {
+  margin-top: clamp(48px, 8vw, 96px);
+}
+
+.project-row-tunnl {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+}
+
+.project-row-tunnl .project-visual {
+  grid-area: 1 / 1;
+}
+
+.project-copy {
+  max-width: 27rem;
+}
+
+.project-copy :is(h2, h3) {
+  margin: 0 0 8px;
+  font-size: clamp(2.4rem, 5vw, 4.25rem);
+  line-height: 1.02;
+  letter-spacing: -0.055em;
+}
+
+.project-copy p {
+  margin-bottom: 14px;
+  font-size: 1.0625rem;
+}
+
+.project-copy .project-lead,
+.project-intro .project-lead {
+  color: var(--text);
+  font-size: clamp(1.12rem, 2.3vw, 1.45rem);
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+
+.project-copy .project-milestone {
+  color: var(--text);
+  font-size: 0.925rem;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 22px;
+}
+
+.project-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 18px;
+  border: 1px solid var(--site-rule);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 650;
+}
+
+.project-button:hover {
+  border-color: var(--cyan);
+}
+
+.project-button-primary {
+  border-color: transparent;
+  background: var(--cyan);
+  color: #0a161c;
+}
+
+.project-button-primary:hover {
+  border-color: transparent;
+  background: #adf3f8;
+}
+
+.project-actions .app-store-badge-link {
+  width: 120px;
+  min-height: 44px;
+}
+
+.project-text-link {
+  display: inline-block;
+  min-height: 44px;
+  padding-block: 10px;
+  color: var(--cyan);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.24em;
+}
+
+.project-text-link:hover {
+  color: var(--text);
+}
+
+.project-visual,
+.admin-screenshot a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #495762;
+  border-radius: 12px;
+}
+
+.project-visual:hover,
+.admin-screenshot a:hover {
+  border-color: var(--cyan);
+}
+
+.workout-preview {
+  display: grid;
+  place-items: center;
+  min-height: 320px;
+  aspect-ratio: 1.2;
+  padding: clamp(19px, 2.6vw, 36px);
+  background:
+    radial-gradient(ellipse at 70% 22%, #53718b 0%, transparent 64%),
+    linear-gradient(147deg, #263d52 5%, #152433 52%, #0c151d 96%);
+}
+
+.workout-device {
+  width: clamp(128px, 15vw, 196px);
+  overflow: hidden;
+  padding: 3px;
+  border: 1px solid #7e94a5;
+  border-radius: 15% / 7%;
+  background: #090f14;
+  box-shadow: 0 16px 42px #05090fbf, 0 2px 6px #05090fbf;
+  transform: rotate(7deg);
+}
+
+.workout-device img {
+  width: 100%;
+  height: auto;
+  border-radius: inherit;
+}
+
+.relay-preview img,
+.admin-screenshot img {
+  width: 100%;
+  height: auto;
+}
+
+.project-intro {
+  margin-bottom: clamp(24px, 4vw, 46px);
+}
+
+.project-intro h1 {
+  margin-top: 12px;
+  margin-bottom: 7px;
+  font-size: clamp(3.5rem, 7vw, 5rem);
+}
+
+.project-intro .project-lead {
+  margin-bottom: 12px;
+}
+
+.project-intro p {
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+}
+
+.admin-screenshot {
+  margin: 0;
+}
+
+.admin-screenshot figcaption {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 700px) {
+  .portfolio-intro h1 {
+    font-size: clamp(2.65rem, 11vw, 4.5rem);
+    text-wrap: initial;
+  }
+
+  .project-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-row-tunnl .project-visual {
+    grid-area: auto;
+  }
+
+  .workout-preview {
+    aspect-ratio: 1.2;
+    min-height: 290px;
+  }
+
+  .workout-device {
+    width: clamp(103px, 31vw, 155px);
+  }
+}

@@ -2177,7 +2177,6 @@ body .home-shell main {
   }
 
   body .site-header,
-  body .site-shell:not(.home-shell) main,
   body .home-shell .site-header,
   body .home-shell .home-section {
     width: min(var(--site-content-width), calc(100% - 144px));
@@ -4029,4 +4028,205 @@ main,
   .lil-post-count {
     font-size: 13px;
   }
+}
+
+/* Shared site navigation and footer */
+:root {
+  --content-width: min(1120px, calc(100% - 2 * clamp(18px, 5vw, 56px)));
+  --site-rule: #3b4855;
+}
+
+body {
+  background: #101419;
+}
+
+body::before {
+  content: none;
+}
+
+.site-shell.lil-log-theme {
+  background: transparent;
+}
+
+.site-shell > .site-header,
+.site-shell > .site-footer {
+  width: var(--content-width);
+  margin-inline: auto;
+  align-items: center;
+  padding: 18px 0;
+  background: transparent;
+}
+
+.site-header .brand,
+.site-footer .brand {
+  gap: 9px;
+  font-weight: 500;
+}
+
+.site-header .brand-mark,
+.site-footer .brand-mark {
+  display: inline;
+  width: auto;
+  height: auto;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.site-header .nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px clamp(14px, 2.8vw, 32px);
+  width: auto;
+  padding: 0;
+  font-weight: 550;
+}
+
+.site-header .nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.site-header .nav a.active,
+.site-header .nav a:hover {
+  color: var(--cyan);
+  text-decoration: underline;
+  text-underline-offset: 7px;
+}
+
+.site-shell > .site-footer {
+  margin-top: 0;
+  padding-block: 24px 32px;
+}
+
+.site-footer .footer-links {
+  gap: 10px clamp(14px, 2vw, 26px);
+}
+
+.site-shell :is(a, button, summary):focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
+.site-shell > main {
+  width: var(--content-width);
+  margin-inline: auto;
+}
+
+.profile h1 {
+  max-width: 19ch;
+  font-size: clamp(2.15rem, 4.5vw, 3.9rem);
+  letter-spacing: -0.055em;
+  line-height: 1.04;
+}
+
+@media (max-width: 640px) {
+  .site-shell > .site-header {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 7px 0 3px;
+  }
+
+  .site-header .nav {
+    justify-content: flex-start;
+    column-gap: clamp(14px, 6vw, 28px);
+  }
+
+  .site-shell > .site-footer {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .site-footer .footer-links {
+    display: flex;
+    justify-self: start;
+    justify-content: flex-start;
+    row-gap: 0;
+  }
+}
+
+[data-image-viewer] {
+  cursor: zoom-in;
+}
+
+html:has(.image-viewer[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+.image-viewer {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: max(66px, calc(env(safe-area-inset-top) + 60px)) clamp(12px, 4vw, 48px) max(16px, env(safe-area-inset-bottom));
+  overflow: hidden;
+  border: 0;
+  background: transparent;
+  color: #f5f7fa;
+}
+
+.image-viewer[open] {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+}
+
+.image-viewer::backdrop {
+  background: rgb(5 8 12 / 94%);
+}
+
+.image-viewer img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.image-viewer form {
+  position: absolute;
+  inset-block-start: max(12px, env(safe-area-inset-top));
+  inset-inline-end: max(12px, env(safe-area-inset-right));
+}
+
+.image-viewer button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid #536476;
+  border-radius: 8px;
+  background: #18212b;
+  color: inherit;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.image-viewer button:hover {
+  background: #273545;
+}
+
+.image-viewer button:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+.image-viewer button span {
+  font-size: 1.25rem;
+  line-height: 1;
 }
