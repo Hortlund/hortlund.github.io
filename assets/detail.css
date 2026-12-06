@@ -1,0 +1,364 @@
+.detail-block {
+  margin-top: clamp(32px, 5vw, 58px);
+}
+
+.detail-block > p {
+  max-width: 46rem;
+}
+
+.detail-grid,
+.admin-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 4vw, 48px);
+}
+
+.detail-grid h3 {
+  font-size: clamp(1.15rem, 2.4vw, 1.4rem);
+  letter-spacing: -0.025em;
+}
+
+.detail-grid p {
+  max-width: 33rem;
+  margin-bottom: 0;
+}
+
+.tunnl-intro,
+.app-intro,
+.app-ipad {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+}
+
+.terminal-panel {
+  min-width: 0;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid var(--site-rule);
+  border-radius: 12px;
+  background: #0c1118;
+  color: #d3dce7;
+}
+
+.terminal-panel figcaption {
+  padding: 11px 18px;
+  background: #18212b;
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+.terminal-panel pre {
+  margin: 0;
+  padding: 20px 18px 16px;
+  font: 0.875rem/1.65 ui-monospace, SFMono-Regular, Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.terminal-panel p {
+  margin: 0;
+  padding: 0 18px 16px;
+  font-size: 0.875rem;
+}
+
+.terminal-prompt,
+.terminal-status {
+  color: var(--cyan);
+}
+
+.tunnl-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1.6fr)) minmax(0, 1fr);
+  margin: 0;
+  padding: clamp(14px, 3vw, 26px);
+  border: 1px solid var(--site-rule);
+  border-radius: 12px;
+  background: #161e27;
+  list-style: none;
+}
+
+.tunnl-flow li:not(:last-child) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(2.75rem, 7vw, 7rem);
+  align-items: stretch;
+}
+
+.flow-node {
+  display: grid;
+  place-content: center;
+  min-height: 78px;
+  padding: 10px 6px;
+  border: 1px solid var(--site-rule);
+  border-radius: 8px;
+  background: #10171e;
+  text-align: center;
+}
+
+.flow-node strong {
+  font-size: 1rem;
+}
+
+.flow-node small {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.flow-hop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.flow-hop::after {
+  color: var(--cyan);
+  content: "⟶";
+  font-size: clamp(1.25rem, 3.8vw, 2.25rem);
+  line-height: 0.8;
+}
+
+.relay-roles {
+  margin-top: 24px;
+}
+
+.relay-roles .project-text-link {
+  margin-top: 6px;
+}
+
+.admin-gallery {
+  gap: clamp(14px, 2.5vw, 28px);
+}
+
+@media (min-width: 701px) {
+  .admin-gallery a {
+    aspect-ratio: 1440 / 940;
+  }
+
+  .admin-gallery img {
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+  }
+}
+
+.app-intro .workout-preview {
+  margin: 0;
+  min-height: 290px;
+  aspect-ratio: 1.09;
+}
+
+.app-intro .workout-device {
+  width: clamp(115px, 13vw, 172px);
+}
+
+.app-title {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2vw, 20px);
+  margin-bottom: 12px;
+}
+
+.app-title img {
+  width: clamp(44px, 6vw, 76px);
+  height: auto;
+  border-radius: 25%;
+}
+
+.app-title h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 6.2vw, 4.65rem);
+  text-wrap: initial;
+}
+
+.project-actions .app-milestone {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.app-gallery {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 23%;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 6px 5px 16px;
+  scroll-padding-inline-start: 5px;
+  scroll-snap-type: x proximity;
+  scrollbar-color: #687889 #18212b;
+}
+
+.app-gallery:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+.app-gallery figure,
+.app-ipad figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.app-gallery figure {
+  scroll-snap-align: start;
+}
+
+.app-gallery a {
+  display: block;
+  border: 1px solid var(--site-rule);
+  border-radius: 16px;
+}
+
+.app-gallery a:hover {
+  border-color: var(--cyan);
+}
+
+.app-gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+
+.app-gallery figcaption,
+.app-ipad figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.app-ipad figure {
+  grid-area: 1 / 1;
+}
+
+.app-ipad .project-visual {
+  display: grid;
+  place-items: center;
+  padding: 18px 22px;
+  background: radial-gradient(ellipse at 60% 20%, #32475b, #17222e 75%);
+}
+
+.app-ipad img {
+  width: min(100%, 260px);
+  height: auto;
+  border: 2px solid #5b6d7f;
+  border-radius: 14px;
+  box-shadow: 0 8px 26px #070d15a6;
+}
+
+.app-ipad h2 {
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  letter-spacing: -0.035em;
+}
+
+.product-faq {
+  display: grid;
+  gap: 8px;
+}
+
+.product-faq details {
+  border-radius: 10px;
+  background: #171f28;
+}
+
+.product-faq summary {
+  display: flex;
+  min-height: 48px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 13px 18px;
+  cursor: pointer;
+  font-weight: 650;
+  list-style: none;
+}
+
+.product-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.product-faq summary::after {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  margin-inline-end: 3px;
+  border: solid var(--muted);
+  border-width: 0 1px 1px 0;
+  content: "";
+  transform: rotate(45deg);
+}
+
+.product-faq details[open] summary::after {
+  transform: rotate(225deg);
+}
+
+.product-faq details p {
+  max-width: 48rem;
+  margin: 0 18px 16px;
+}
+
+.product-faq .wgj-support-links {
+  margin: 0 18px 16px;
+}
+
+@media (max-width: 700px) {
+  .tunnl-intro,
+  .app-intro,
+  .app-ipad,
+  .detail-grid,
+  .admin-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .app-intro .workout-preview {
+    aspect-ratio: 1.25;
+  }
+
+  .app-intro .workout-device {
+    width: clamp(108px, 33vw, 160px);
+  }
+
+  .app-gallery {
+    grid-auto-columns: 42%;
+    gap: 12px;
+  }
+
+  .app-ipad figure {
+    grid-area: auto;
+  }
+}
+
+@media (max-width: 510px) {
+  .tunnl-flow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tunnl-flow li:not(:last-child) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .flow-node {
+    min-height: 0;
+    grid-auto-flow: column;
+    align-items: baseline;
+    gap: 8px;
+    padding: 8px 6px;
+  }
+
+  .flow-hop {
+    flex-direction: row-reverse;
+    gap: 8px;
+    padding-block: 4px;
+  }
+
+  .flow-hop::after {
+    content: "↓";
+    font-size: 1rem;
+    line-height: 1;
+  }
+}

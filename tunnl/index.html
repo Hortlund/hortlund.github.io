@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>tunnl | Self-hosted HTTPS tunnels</title>
+    <meta name="description" content="Run your own tunnl relay, share local apps and APIs over HTTPS, and manage tunnels and client tokens from the admin panel.">
+    <meta name="theme-color" content="#101419">
+    <link rel="canonical" href="https://highball.se/tunnl/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="highball.se">
+    <meta property="og:title" content="tunnl | Self-hosted HTTPS tunnels">
+    <meta property="og:description" content="Share local apps and APIs over HTTPS through a relay you host.">
+    <meta property="og:url" content="https://highball.se/tunnl/">
+    <meta property="og:image" content="https://highball.se/assets/tunnl-admin-overview.webp">
+    <meta property="og:image:alt" content="tunnl admin overview with sample traffic and active tunnels">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="../assets/highball-icon.svg">
+    <link rel="stylesheet" href="../assets/styles.css">
+    <link rel="stylesheet" href="../assets/projects.css">
+    <link rel="stylesheet" href="../assets/detail.css">
+  </head>
+  <body data-nav-page="apps.html">
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="highball.se home">
+          <span class="brand-mark">ハイボ</span>
+          <span>highball.se</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="../index.html" data-nav>Home</a>
+          <a href="../apps.html" data-nav>Projects</a>
+          <a href="../lil-log.html" data-nav>Lil Log</a>
+          <a href="../about.html" data-nav>About</a>
+        </nav>
+      </header>
+
+      <main class="project-main">
+        <header class="project-intro">
+          <a class="project-text-link" href="../apps.html"><span aria-hidden="true">←</span> All projects</a>
+          <div class="tunnl-intro">
+            <div>
+              <h1>tunnl</h1>
+              <p class="project-lead">Self-hosted HTTPS tunnels for local apps and APIs.</p>
+              <p>Share a local preview, receive webhooks, or test a feature branch from another device through a relay you host.</p>
+              <div class="project-actions">
+                <a class="project-button project-button-primary" href="https://github.com/Hortlund/tunnl">View on GitHub</a>
+                <a class="project-button" href="https://github.com/Hortlund/tunnl/releases/tag/v0.1.0">Download v0.1.0</a>
+              </div>
+            </div>
+            <figure class="terminal-panel">
+              <figcaption>Local terminal</figcaption>
+              <pre><code><span class="terminal-prompt">$</span> tunnl --port 3001 --domain demo
+
+<span class="terminal-status">tunnl connected</span>
+  public: https://demo.example.com
+  target: http://127.0.0.1:3001</code></pre>
+              <p>Example with the relay address and client token saved.</p>
+            </figure>
+          </div>
+        </header>
+
+        <section class="detail-block" aria-labelledby="tunnl-flow-title">
+          <h2 class="project-list-heading" id="tunnl-flow-title">How it works</h2>
+
+          <ol class="tunnl-flow" aria-label="Request path">
+            <li>
+              <div class="flow-node"><strong>Browser</strong><small>Public URL</small></div>
+              <span class="flow-hop">HTTPS</span>
+            </li>
+            <li>
+              <div class="flow-node"><strong>Relay</strong><small><code>tunnld</code></small></div>
+              <span class="flow-hop">QUIC</span>
+            </li>
+            <li>
+              <div class="flow-node"><strong>Client</strong><small><code>tunnl</code></small></div>
+              <span class="flow-hop">HTTP</span>
+            </li>
+            <li><div class="flow-node"><strong>Local app</strong><small>Port 3001</small></div></li>
+          </ol>
+
+          <div class="detail-grid relay-roles">
+            <div>
+              <h3>Host the relay</h3>
+              <p>Run <code>tunnld</code> on a public server with a domain you control. The relay accepts browser requests over HTTPS and routes each subdomain through the matching client tunnel. The Docker Compose guide covers wildcard DNS, TLS, and opening port 443 over TCP for HTTPS and UDP for QUIC.</p>
+              <a class="project-text-link" href="https://github.com/Hortlund/tunnl/blob/v0.1.0/docs/production.md">Server setup <span aria-hidden="true">↗</span></a>
+            </div>
+            <div>
+              <h3>Run the client</h3>
+              <p>Run <code>tunnl</code> where it can reach your app. It authenticates to the relay with a client token, opens an outbound QUIC connection, and prints the public URL. Use a temporary URL, reserve a name, or save several tunnels in a project profile.</p>
+              <a class="project-text-link" href="https://github.com/Hortlund/tunnl/blob/v0.1.0/docs/client.md">Client guide <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </section>
+
+        <section class="detail-block" aria-labelledby="management-title">
+          <h2 class="project-list-heading" id="management-title">Manage the relay</h2>
+          <p>The optional admin panel shows traffic and relay health, and lets you manage active tunnels, reserved names, and client tokens.</p>
+
+          <div class="admin-gallery">
+            <figure class="admin-screenshot">
+              <a href="../assets/tunnl-admin-overview.webp" data-image-viewer aria-label="Open relay overview screenshot">
+                <img src="../assets/tunnl-admin-overview.webp" width="1440" height="1096" alt="Relay overview showing traffic, relay health, and three active tunnels" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Relay overview · Demo data</figcaption>
+            </figure>
+            <figure class="admin-screenshot">
+              <a href="../assets/tunnl-admin-tunnels.webp" data-image-viewer aria-label="Open tunnels and reservations screenshot">
+                <img src="../assets/tunnl-admin-tunnels.webp" width="1440" height="940" alt="Tunnels view listing active connections and reserved domains, including two offline reservations" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Tunnels and reservations · Demo data</figcaption>
+            </figure>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <a class="brand" href="../index.html" aria-label="highball.se home">
+            <span class="brand-mark">ハイボ</span>
+            <span>highball.se</span>
+          </a>
+          <p class="muted">&copy; <span data-current-year></span> highball.se. All rights reserved.</p>
+        </div>
+
+        <div class="footer-links" aria-label="Footer links">
+          <a href="../apps.html">Projects</a>
+          <a href="../lil-log.html">Lil Log</a>
+          <a href="../about.html">About</a>
+          <a href="https://www.linkedin.com/in/andreas-hortlund-245482121" target="_blank">LinkedIn</a>
+          <a href="https://github.com/Hortlund" target="_blank">GitHub</a>
+          <a href="https://x.com/hortlund" target="_blank">X</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="../assets/script.js"></script>
+  </body>
+</html>
