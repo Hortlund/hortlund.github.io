@@ -46,7 +46,7 @@
               <p>Share a local preview, receive webhooks, or test a feature branch from another device through a relay you host.</p>
               <div class="project-actions">
                 <a class="project-button project-button-primary" href="https://github.com/Hortlund/tunnl">View on GitHub</a>
-                <a class="project-button" href="https://github.com/Hortlund/tunnl/releases/tag/v0.1.0">Download v0.1.0</a>
+                <a class="project-button" href="https://github.com/Hortlund/tunnl/releases/tag/v0.3.0">Download v0.3.0</a>
               </div>
             </div>
             <figure class="terminal-panel">
@@ -84,12 +84,13 @@
             <div>
               <h3>Host the relay</h3>
               <p>Run <code>tunnld</code> on a public server with a domain you control. The relay accepts browser requests over HTTPS and routes each subdomain through the matching client tunnel. The Docker Compose guide covers wildcard DNS, TLS, and opening port 443 over TCP for HTTPS and UDP for QUIC.</p>
-              <a class="project-text-link" href="https://github.com/Hortlund/tunnl/blob/v0.1.0/docs/production.md">Server setup <span aria-hidden="true">↗</span></a>
+              <a class="project-text-link" href="https://github.com/Hortlund/tunnl/blob/v0.3.0/docs/production.md">Server setup <span aria-hidden="true">↗</span></a>
             </div>
             <div>
               <h3>Run the client</h3>
               <p>Run <code>tunnl</code> where it can reach your app. It authenticates to the relay with a client token, opens an outbound QUIC connection, and prints the public URL. Use a temporary URL, reserve a name, or save several tunnels in a project profile.</p>
-              <a class="project-text-link" href="https://github.com/Hortlund/tunnl/blob/v0.1.0/docs/client.md">Client guide <span aria-hidden="true">↗</span></a>
+              <a class="project-text-link" href="https://github.com/Hortlund/tunnl/blob/v0.3.0/docs/client.md">Client guide <span aria-hidden="true">↗</span></a>
+              <p><strong>Upgrading from v0.1.0?</strong> Check <code>tunnl --version</code> first. If you have v0.1.0, <a href="https://github.com/Hortlund/tunnl/blob/v0.3.0/docs/client.md#update-the-cli">reinstall the client once to keep your settings</a> before using newer commands. The old client can start a saved tunnel instead.</p>
             </div>
           </div>
         </section>
