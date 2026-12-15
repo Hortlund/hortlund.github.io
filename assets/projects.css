@@ -40,7 +40,8 @@
   gap: clamp(28px, 5vw, 72px);
 }
 
-.project-row-jim {
+.project-row-jim,
+.project-row-rush {
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
 }
 
@@ -182,6 +183,7 @@
 }
 
 .relay-preview img,
+.race-preview img,
 .admin-screenshot img {
   width: 100%;
   height: auto;
